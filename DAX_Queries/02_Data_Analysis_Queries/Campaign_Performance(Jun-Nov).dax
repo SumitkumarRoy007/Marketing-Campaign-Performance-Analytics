@@ -1,0 +1,13 @@
+// Overall six-month marketing performance
+
+EVALUATE
+ROW(
+    "Total Spend", [Total Spend],
+    "Total Impressions", [Total Impressions],
+    "Total Reach", [Total Reach],
+    "Total Link Clicks", [Total Link Clicks],
+    "Total All Clicks", [Total All Clicks],
+    "Overall CTR", [Overall CTR],
+    "Average CPC", [Average CPC],
+    "CPM", [CPM]
+)

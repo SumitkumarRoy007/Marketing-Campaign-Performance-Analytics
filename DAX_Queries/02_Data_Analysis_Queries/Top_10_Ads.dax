@@ -1,0 +1,14 @@
+
+EVALUATE
+TOPN(
+    10,
+    SUMMARIZE(
+        Advertising_Kpis,
+        Advertising_Kpis[Campaign name],
+        "Total Leads", SUM(Advertising_Kpis[Leads]),
+        "Total Spend", SUM(Advertising_Kpis[Amount spent (INR)]),
+        "Total Clicks", SUM(Advertising_Kpis[Clicks (all)]),
+        "Total Impressions", SUM(Advertising_Kpis[Impressions])
+    ),
+    [Total Leads], DESC
+)

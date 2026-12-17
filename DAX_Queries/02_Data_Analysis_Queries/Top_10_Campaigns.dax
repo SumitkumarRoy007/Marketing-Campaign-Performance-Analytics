@@ -1,0 +1,18 @@
+EVALUATE
+TOPN(
+    10,
+    ADDCOLUMNS(
+        SUMMARIZE(
+            Advertising_Kpis,
+            Advertising_Kpis[Campaign name]
+        ),
+        "Impressions", CALCULATE(SUM(Advertising_Kpis[Impressions])),
+        "Clicks", CALCULATE(SUM(Advertising_Kpis[Clicks (all)])),
+        "CTR %",
+            DIVIDE(
+                CALCULATE(SUM(Advertising_Kpis[Clicks (all)])),
+                CALCULATE(SUM(Advertising_Kpis[Impressions]))
+            ) * 100
+    ),
+    [CTR %], DESC
+)

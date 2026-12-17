@@ -1,0 +1,20 @@
+EVALUATE
+ADDCOLUMNS(
+    SUMMARIZE(
+        Advertising_Kpis,
+        Advertising_Kpis[Campaign name]
+    ),
+    "Total Spend", CALCULATE(SUM(Advertising_Kpis[Amount spent (INR)])),
+    "Total Clicks", CALCULATE(SUM(Advertising_Kpis[Clicks (all)])),
+    "Total Leads", CALCULATE(SUM(Advertising_Kpis[Leads])),
+    "CPC",
+        DIVIDE(
+            CALCULATE(SUM(Advertising_Kpis[Amount spent (INR)])),
+            CALCULATE(SUM(Advertising_Kpis[Clicks (all)]))
+        ),
+    "CPL",
+        DIVIDE(
+            CALCULATE(SUM(Advertising_Kpis[Amount spent (INR)])),
+            CALCULATE(SUM(Advertising_Kpis[Leads]))
+        )
+)
