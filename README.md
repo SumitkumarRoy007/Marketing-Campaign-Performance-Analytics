@@ -542,7 +542,18 @@ The project strengthened my understanding of how raw business data can be conver
 
 ---
 
-## 18. Conclusion
+## 18. Power BI Dashboard – Six-Month Marketing Analysis
+
+The interactive Power BI dashboard consolidates six months of marketing campaign data into a single analytical view.
+
+It provides insights into advertising expenditure, impressions, reach, clicks, link clicks, and lead generation.
+
+**Dashboard Preview**
+
+<img width="789" height="447" alt="Six_Months_Performance_Dashboard" src="https://github.com/user-attachments/assets/1991fd9f-37b7-43de-ba70-92c36cd598db" />
+
+
+## 19. Conclusion
 
 The Marketing Campaign Performance Analytics project demonstrates an end-to-end approach to solving a practical marketing analytics problem.
 
@@ -554,11 +565,19 @@ It also provides a foundation for further development in marketing analytics and
 
 ---
 
-## 19. Author
+## 20. Author
 
-**Somnath Mondal**
+**Sumit Kumar Roy**
 
 Aspiring Data Analyst | Business Analyst
+
+Current Role: Data Analyst Apprentice at Srijan Realty
+
+Department: Commercial Marketing
+
+Technical Skills: Python | SQL | Excel | Power BI | DAX
+
+Interests: Data Analytics | Business Intelligence | Marketing Analytics
 
 **Technical Skills:** Python | SQL | Excel | Power BI | DAX | Data Analysis
 
