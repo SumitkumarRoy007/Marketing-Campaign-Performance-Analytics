@@ -1,0 +1,2 @@
+Total Ads = 
+DISTINCTCOUNT('Advertising_Kpis'[Ad name])

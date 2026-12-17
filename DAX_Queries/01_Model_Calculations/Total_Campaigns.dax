@@ -1,0 +1,2 @@
+Total Campaigns = 
+DISTINCTCOUNT('Advertising_Kpis'[Campaign name])

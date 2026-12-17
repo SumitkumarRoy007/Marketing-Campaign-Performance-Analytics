@@ -1,0 +1,2 @@
+Total Spend = 
+SUM('Advertising_Kpis'[Amount spent (INR)])

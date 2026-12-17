@@ -1,0 +1,2 @@
+Total Impressions = 
+SUM('Advertising_Kpis'[Impressions])

@@ -1,0 +1,2 @@
+Total All Clicks = 
+SUM('Advertising_Kpis'[Clicks (all)])
